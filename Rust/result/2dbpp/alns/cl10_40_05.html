@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Packing Solution</title>
+</head>
+
+<body>
+    <canvas id="myCanvas" width="1280" height="8000" style="width: 1280px; height: 8000px;"></canvas>
+    <script type="text/javascript">
+        var canvas = document.getElementById("myCanvas");
+        var context = canvas.getContext("2d");
+
+
+	 var json={"instance_id":"cl10_40_05","packs":[{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":0,"w":79,"h":80,"x1":0,"y1":0},{"bin_id":0,"w":16,"h":69,"x1":79,"y1":0},{"bin_id":0,"w":4,"h":98,"x1":95,"y1":0},{"bin_id":0,"w":1,"h":21,"x1":99,"y1":0},{"bin_id":0,"w":14,"h":24,"x1":79,"y1":69},{"bin_id":0,"w":42,"h":13,"x1":0,"y1":80},{"bin_id":0,"w":12,"h":13,"x1":42,"y1":80},{"bin_id":0,"w":15,"h":6,"x1":54,"y1":80},{"bin_id":0,"w":9,"h":10,"x1":69,"y1":80},{"bin_id":0,"w":50,"h":5,"x1":0,"y1":93},{"bin_id":0,"w":71,"h":2,"x1":0,"y1":98}],"used":9447,"waste":553},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":1,"w":68,"h":58,"x1":0,"y1":0},{"bin_id":1,"w":24,"h":50,"x1":68,"y1":0},{"bin_id":1,"w":18,"h":48,"x1":68,"y1":50},{"bin_id":1,"w":12,"h":37,"x1":86,"y1":50},{"bin_id":1,"w":39,"h":42,"x1":0,"y1":58},{"bin_id":1,"w":10,"h":40,"x1":39,"y1":58},{"bin_id":1,"w":18,"h":38,"x1":49,"y1":58}],"used":9174,"waste":826},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":2,"w":38,"h":99,"x1":0,"y1":0},{"bin_id":2,"w":54,"h":58,"x1":38,"y1":0},{"bin_id":2,"w":6,"h":42,"x1":92,"y1":0},{"bin_id":2,"w":6,"h":39,"x1":92,"y1":42},{"bin_id":2,"w":23,"h":23,"x1":38,"y1":58},{"bin_id":2,"w":25,"h":39,"x1":61,"y1":58}],"used":8884,"waste":1116},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":3,"w":36,"h":80,"x1":0,"y1":0},{"bin_id":3,"w":56,"h":51,"x1":36,"y1":0},{"bin_id":3,"w":49,"h":43,"x1":36,"y1":51},{"bin_id":3,"w":13,"h":37,"x1":85,"y1":51},{"bin_id":3,"w":26,"h":10,"x1":0,"y1":80}],"used":8584,"waste":1416},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":4,"w":39,"h":68,"x1":0,"y1":0},{"bin_id":4,"w":39,"h":48,"x1":39,"y1":0},{"bin_id":4,"w":18,"h":38,"x1":78,"y1":0},{"bin_id":4,"w":37,"h":48,"x1":39,"y1":48},{"bin_id":4,"w":34,"h":25,"x1":0,"y1":68}],"used":7834,"waste":2166},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,46,2],[47,99,12]]},"placements":[{"bin_id":5,"w":67,"h":33,"x1":0,"y1":0},{"bin_id":5,"w":10,"h":33,"x1":67,"y1":0},{"bin_id":5,"w":35,"h":50,"x1":0,"y1":33},{"bin_id":5,"w":44,"h":25,"x1":35,"y1":33},{"bin_id":5,"w":27,"h":30,"x1":35,"y1":58},{"bin_id":5,"w":47,"h":10,"x1":0,"y1":88}],"used":6671,"waste":2599}]}; 
+ function draw_bin(u, x0, y0, pack, ctx) {
+            ctx.beginPath();
+            ctx.lineWidth = "2";
+            ctx.strokeStyle = "black";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                ctx.rect(x, y, u * p.w, u * p.h);
+                ctx.fillStyle = '#' + Math.floor(Math.random() * 11519161).toString(16);
+                // ctx.fillStyle = 'green';
+                ctx.fill();
+            }
+            ctx.rect(x0, y0, u * pack.bin.width, u * pack.bin.height);
+            ctx.stroke();
+            ctx.closePath();
+
+            ctx.fillStyle = 'black';
+            ctx.font = "14px times bold small-caps";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                let text = p.w + "x" + p.h;
+                ctx.fillText(text, x + 2, y + 16);
+            }
+            let text = "bin " + pack.bin.width + "x" + pack.bin.height;
+            ctx.fillText(text, x0 + u * pack.bin.width / 3, y0 + u * pack.bin.height + 30);
+        }
+
+        var u = Math.floor(300 / json.packs[0].bin.width);
+        for (var i = 0; i < json.packs.length; ++i) {
+            var x = i % 4;
+            var y = Math.floor(i / 4);
+            draw_bin(u, 20 + 320 * x, 20 + 360 * y, json.packs[i], context);
+        }
+    </script>
+</body>
+
+</html>
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Packing Solution</title>
+</head>
+
+<body>
+    <canvas id="myCanvas" width="1280" height="8000" style="width: 1280px; height: 8000px;"></canvas>
+    <script type="text/javascript">
+        var canvas = document.getElementById("myCanvas");
+        var context = canvas.getContext("2d");
+
+
+	 var json={'instance_id': 'class7_60_1', 'packs': [{'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 86, 'h': 93, 'x1': 0, 'y1': 0}, {'w': 11, 'h': 98, 'x1': 89, 'y1': 0}, {'w': 2, 'h': 78, 'x1': 87, 'y1': 0}, {'w': 87, 'h': 5, 'x1': 2, 'y1': 93}], 'used': 9667, 'waste': 333}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 60, 'h': 90, 'x1': 0, 'y1': 0}, {'w': 40, 'h': 48, 'x1': 60, 'y1': 0}, {'w': 36, 'h': 42, 'x1': 60, 'y1': 48}, {'w': 100, 'h': 8, 'x1': 0, 'y1': 90}], 'used': 9632, 'waste': 368}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 98, 'h': 42, 'x1': 0, 'y1': 0}, {'w': 97, 'h': 39, 'x1': 0, 'y1': 42}, {'w': 88, 'h': 19, 'x1': 12, 'y1': 81}], 'used': 9571, 'waste': 429}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 98, 'h': 39, 'x1': 0, 'y1': 0}, {'w': 99, 'h': 43, 'x1': 0, 'y1': 39}, {'w': 77, 'h': 18, 'x1': 23, 'y1': 82}], 'used': 9465, 'waste': 535}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 80, 'h': 56, 'x1': 0, 'y1': 0}, {'w': 20, 'h': 70, 'x1': 80, 'y1': 0}, {'w': 76, 'h': 14, 'x1': 4, 'y1': 56}, {'w': 78, 'h': 30, 'x1': 22, 'y1': 70}], 'used': 9284, 'waste': 716}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 86, 'h': 36, 'x1': 0, 'y1': 0}, {'w': 96, 'h': 47, 'x1': 0, 'y1': 36}, {'w': 98, 'h': 17, 'x1': 2, 'y1': 83}], 'used': 9274, 'waste': 726}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 88, 'h': 73, 'x1': 0, 'y1': 0}, {'w': 94, 'h': 21, 'x1': 0, 'y1': 73}, {'w': 71, 'h': 6, 'x1': 29, 'y1': 94}], 'used': 8824, 'waste': 1176}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 79, 'h': 37, 'x1': 0, 'y1': 0}, {'w': 96, 'h': 46, 'x1': 0, 'y1': 37}, {'w': 85, 'h': 17, 'x1': 15, 'y1': 83}], 'used': 8784, 'waste': 1216}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 70, 'h': 49, 'x1': 0, 'y1': 0}, {'w': 16, 'h': 97, 'x1': 84, 'y1': 0}, {'w': 84, 'h': 19, 'x1': 0, 'y1': 49}, {'w': 76, 'h': 29, 'x1': 8, 'y1': 68}], 'used': 8782, 'waste': 1218}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 85, 'h': 5, 'x1': 0, 'y1': 0}, {'w': 93, 'h': 32, 'x1': 0, 'y1': 5}, {'w': 85, 'h': 32, 'x1': 0, 'y1': 37}, {'w': 92, 'h': 20, 'x1': 0, 'y1': 69}, {'w': 74, 'h': 11, 'x1': 26, 'y1': 89}], 'used': 8775, 'waste': 1225}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 57, 'h': 80, 'x1': 0, 'y1': 0}, {'w': 31, 'h': 97, 'x1': 69, 'y1': 0}, {'w': 66, 'h': 17, 'x1': 3, 'y1': 80}], 'used': 8689, 'waste': 1311}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 66, 'h': 49, 'x1': 0, 'y1': 0}, {'w': 19, 'h': 83, 'x1': 81, 'y1': 0}, {'w': 75, 'h': 34, 'x1': 6, 'y1': 49}, {'w': 68, 'h': 16, 'x1': 0, 'y1': 83}, {'w': 94, 'h': 1, 'x1': 6, 'y1': 99}], 'used': 8543, 'waste': 1457}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 88, 'h': 77, 'x1': 0, 'y1': 0}, {'w': 72, 'h': 23, 'x1': 28, 'y1': 77}], 'used': 8432, 'waste': 1568}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 76, 'h': 20, 'x1': 0, 'y1': 0}, {'w': 66, 'h': 22, 'x1': 0, 'y1': 20}, {'w': 99, 'h': 18, 'x1': 0, 'y1': 42}, {'w': 79, 'h': 40, 'x1': 21, 'y1': 60}], 'used': 7914, 'waste': 2086}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 68, 'h': 32, 'x1': 0, 'y1': 0}, {'w': 73, 'h': 44, 'x1': 0, 'y1': 32}, {'w': 98, 'h': 24, 'x1': 2, 'y1': 76}], 'used': 7740, 'waste': 2260}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 79, 'h': 37, 'x1': 0, 'y1': 0}, {'w': 90, 'h': 20, 'x1': 0, 'y1': 37}, {'w': 69, 'h': 37, 'x1': 0, 'y1': 57}], 'used': 7276, 'waste': 2724}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 99, 0]]}, 'placements': [{'w': 44, 'h': 87, 'x1': 0, 'y1': 0}, {'w': 25, 'h': 26, 'x1': 75, 'y1': 0}, {'w': 74, 'h': 8, 'x1': 0, 'y1': 87}], 'used': 5070, 'waste': 4930}, {'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 66, 85], [67, 99, 100]]}, 'placements': [{'w': 67, 'h': 15, 'x1': 0, 'y1': 0}], 'used': 1005, 'waste': 0}]}; 
+ function draw_bin(u, x0, y0, pack, ctx) {
+            ctx.beginPath();
+            ctx.lineWidth = "2";
+            ctx.strokeStyle = "black";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                ctx.rect(x, y, u * p.w, u * p.h);
+                ctx.fillStyle = '#' + Math.floor(Math.random() * 11519161).toString(16);
+                // ctx.fillStyle = 'green';
+                ctx.fill();
+            }
+            ctx.rect(x0, y0, u * pack.bin.width, u * pack.bin.height);
+            ctx.stroke();
+            ctx.closePath();
+
+            ctx.fillStyle = 'black';
+            ctx.font = "14px times bold small-caps";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                let text = p.w + "x" + p.h;
+                ctx.fillText(text, x + 2, y + 16);
+            }
+            let text = "bin " + pack.bin.width + "x" + pack.bin.height;
+            ctx.fillText(text, x0 + u * pack.bin.width / 3, y0 + u * pack.bin.height + 30);
+        }
+
+        var u = Math.floor(300 / json.packs[0].bin.width);
+        for (var i = 0; i < json.packs.length; ++i) {
+            var x = i % 4;
+            var y = Math.floor(i / 4);
+            draw_bin(u, 20 + 320 * x, 20 + 360 * y, json.packs[i], context);
+        }
+    </script>
+</body>
+
+</html>
+

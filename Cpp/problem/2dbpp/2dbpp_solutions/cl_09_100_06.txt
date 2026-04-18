@@ -1,0 +1,72 @@
+bins:71
+bin:0 nbitems:2 items:3 44 
+bin:1 nbitems:1 items:12 
+bin:2 nbitems:2 items:33 22 
+bin:3 nbitems:2 items:92 20 
+bin:4 nbitems:3 items:5 41 9 
+bin:5 nbitems:1 items:14 
+bin:6 nbitems:2 items:16 87 
+bin:7 nbitems:1 items:17 
+bin:8 nbitems:3 items:18 31 50 
+bin:9 nbitems:1 items:28 
+bin:10 nbitems:2 items:29 70 
+bin:11 nbitems:1 items:39 
+bin:12 nbitems:1 items:49 
+bin:13 nbitems:2 items:60 61 
+bin:14 nbitems:1 items:90 
+bin:15 nbitems:1 items:93 
+bin:16 nbitems:2 items:95 78 
+bin:17 nbitems:2 items:98 7 
+bin:18 nbitems:2 items:99 4 
+bin:19 nbitems:1 items:0 
+bin:20 nbitems:1 items:1 
+bin:21 nbitems:1 items:6 
+bin:22 nbitems:1 items:8 
+bin:23 nbitems:1 items:10 
+bin:24 nbitems:1 items:11 
+bin:25 nbitems:1 items:13 
+bin:26 nbitems:1 items:15 
+bin:27 nbitems:2 items:19 89 
+bin:28 nbitems:1 items:21 
+bin:29 nbitems:2 items:23 81 
+bin:30 nbitems:1 items:24 
+bin:31 nbitems:1 items:26 
+bin:32 nbitems:1 items:27 
+bin:33 nbitems:1 items:30 
+bin:34 nbitems:3 items:32 2 83 
+bin:35 nbitems:2 items:36 82 
+bin:36 nbitems:1 items:37 
+bin:37 nbitems:1 items:38 
+bin:38 nbitems:3 items:40 42 73 
+bin:39 nbitems:2 items:43 48 
+bin:40 nbitems:1 items:45 
+bin:41 nbitems:2 items:46 96 
+bin:42 nbitems:1 items:47 
+bin:43 nbitems:1 items:51 
+bin:44 nbitems:1 items:52 
+bin:45 nbitems:1 items:53 
+bin:46 nbitems:1 items:54 
+bin:47 nbitems:2 items:55 25 
+bin:48 nbitems:1 items:56 
+bin:49 nbitems:1 items:57 
+bin:50 nbitems:1 items:58 
+bin:51 nbitems:1 items:59 
+bin:52 nbitems:2 items:62 97 
+bin:53 nbitems:1 items:63 
+bin:54 nbitems:2 items:64 72 
+bin:55 nbitems:2 items:65 85 
+bin:56 nbitems:1 items:66 
+bin:57 nbitems:1 items:67 
+bin:58 nbitems:2 items:68 34 
+bin:59 nbitems:1 items:69 
+bin:60 nbitems:1 items:71 
+bin:61 nbitems:1 items:74 
+bin:62 nbitems:2 items:75 35 
+bin:63 nbitems:1 items:76 
+bin:64 nbitems:1 items:77 
+bin:65 nbitems:2 items:80 79 
+bin:66 nbitems:1 items:84 
+bin:67 nbitems:1 items:86 
+bin:68 nbitems:1 items:88 
+bin:69 nbitems:1 items:91 
+bin:70 nbitems:1 items:94 

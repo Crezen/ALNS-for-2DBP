@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Packing Solution</title>
+</head>
+
+<body>
+    <canvas id="myCanvas" width="1280" height="8000" style="width: 1280px; height: 8000px;"></canvas>
+    <script type="text/javascript">
+        var canvas = document.getElementById("myCanvas");
+        var context = canvas.getContext("2d");
+
+
+	 var json={"instance_id":"cl10_60_02","packs":[{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":0,"w":97,"h":98,"x1":0,"y1":0},{"bin_id":0,"w":2,"h":26,"x1":97,"y1":0},{"bin_id":0,"w":1,"h":11,"x1":99,"y1":0},{"bin_id":0,"w":22,"h":2,"x1":0,"y1":98},{"bin_id":0,"w":13,"h":2,"x1":22,"y1":98},{"bin_id":0,"w":13,"h":1,"x1":35,"y1":98},{"bin_id":0,"w":4,"h":1,"x1":48,"y1":98}],"used":9656,"waste":344},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":1,"w":76,"h":88,"x1":0,"y1":0},{"bin_id":1,"w":24,"h":17,"x1":76,"y1":0},{"bin_id":1,"w":22,"h":78,"x1":76,"y1":17},{"bin_id":1,"w":7,"h":7,"x1":0,"y1":88},{"bin_id":1,"w":45,"h":11,"x1":7,"y1":88},{"bin_id":1,"w":12,"h":6,"x1":52,"y1":88},{"bin_id":1,"w":38,"h":5,"x1":52,"y1":95}],"used":9618,"waste":382},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":2,"w":49,"h":99,"x1":0,"y1":0},{"bin_id":2,"w":39,"h":75,"x1":49,"y1":0},{"bin_id":2,"w":12,"h":43,"x1":88,"y1":0},{"bin_id":2,"w":9,"h":47,"x1":88,"y1":43},{"bin_id":2,"w":39,"h":16,"x1":49,"y1":75}],"used":9339,"waste":661},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":3,"w":75,"h":98,"x1":0,"y1":0},{"bin_id":3,"w":25,"h":27,"x1":75,"y1":0},{"bin_id":3,"w":19,"h":50,"x1":75,"y1":27},{"bin_id":3,"w":6,"h":12,"x1":94,"y1":27},{"bin_id":3,"w":22,"h":7,"x1":75,"y1":77}],"used":9201,"waste":799},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":4,"w":100,"h":48,"x1":0,"y1":0},{"bin_id":4,"w":100,"h":14,"x1":0,"y1":48},{"bin_id":4,"w":90,"h":20,"x1":0,"y1":62},{"bin_id":4,"w":73,"h":15,"x1":0,"y1":82}],"used":9095,"waste":905},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":5,"w":68,"h":88,"x1":0,"y1":0},{"bin_id":5,"w":32,"h":31,"x1":68,"y1":0},{"bin_id":5,"w":32,"h":11,"x1":68,"y1":31},{"bin_id":5,"w":27,"h":43,"x1":68,"y1":42},{"bin_id":5,"w":47,"h":6,"x1":0,"y1":88},{"bin_id":5,"w":44,"h":6,"x1":47,"y1":88}],"used":9035,"waste":965},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":6,"w":85,"h":77,"x1":0,"y1":0},{"bin_id":6,"w":67,"h":22,"x1":0,"y1":77},{"bin_id":6,"w":28,"h":21,"x1":67,"y1":77}],"used":8607,"waste":1393},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":7,"w":82,"h":53,"x1":0,"y1":0},{"bin_id":7,"w":49,"h":45,"x1":0,"y1":53},{"bin_id":7,"w":48,"h":40,"x1":49,"y1":53}],"used":8471,"waste":1529},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":8,"w":87,"h":42,"x1":0,"y1":0},{"bin_id":8,"w":61,"h":50,"x1":0,"y1":42},{"bin_id":8,"w":39,"h":31,"x1":61,"y1":42},{"bin_id":8,"w":16,"h":27,"x1":61,"y1":73}],"used":8345,"waste":1655},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":9,"w":48,"h":50,"x1":0,"y1":0},{"bin_id":9,"w":41,"h":49,"x1":48,"y1":0},{"bin_id":9,"w":36,"h":42,"x1":48,"y1":49},{"bin_id":9,"w":48,"h":25,"x1":0,"y1":50},{"bin_id":9,"w":44,"h":25,"x1":0,"y1":75}],"used":8221,"waste":1779},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":10,"w":76,"h":88,"x1":0,"y1":0},{"bin_id":10,"w":14,"h":39,"x1":76,"y1":0},{"bin_id":10,"w":5,"h":92,"x1":90,"y1":0}],"used":7694,"waste":2306},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":11,"w":53,"h":82,"x1":0,"y1":0},{"bin_id":11,"w":28,"h":90,"x1":53,"y1":0},{"bin_id":11,"w":48,"h":13,"x1":0,"y1":82}],"used":7490,"waste":2510},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,30,39],[31,42,55],[43,99,50]]},"placements":[{"bin_id":12,"w":43,"h":30,"x1":0,"y1":0},{"bin_id":12,"w":50,"h":19,"x1":43,"y1":0},{"bin_id":12,"w":27,"h":31,"x1":43,"y1":19},{"bin_id":12,"w":41,"h":15,"x1":0,"y1":30},{"bin_id":12,"w":31,"h":16,"x1":0,"y1":45}],"used":4188,"waste":1093}]}; 
+ function draw_bin(u, x0, y0, pack, ctx) {
+            ctx.beginPath();
+            ctx.lineWidth = "2";
+            ctx.strokeStyle = "black";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                ctx.rect(x, y, u * p.w, u * p.h);
+                ctx.fillStyle = '#' + Math.floor(Math.random() * 11519161).toString(16);
+                // ctx.fillStyle = 'green';
+                ctx.fill();
+            }
+            ctx.rect(x0, y0, u * pack.bin.width, u * pack.bin.height);
+            ctx.stroke();
+            ctx.closePath();
+
+            ctx.fillStyle = 'black';
+            ctx.font = "14px times bold small-caps";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                let text = p.w + "x" + p.h;
+                ctx.fillText(text, x + 2, y + 16);
+            }
+            let text = "bin " + pack.bin.width + "x" + pack.bin.height;
+            ctx.fillText(text, x0 + u * pack.bin.width / 3, y0 + u * pack.bin.height + 30);
+        }
+
+        var u = Math.floor(300 / json.packs[0].bin.width);
+        for (var i = 0; i < json.packs.length; ++i) {
+            var x = i % 4;
+            var y = Math.floor(i / 4);
+            draw_bin(u, 20 + 320 * x, 20 + 360 * y, json.packs[i], context);
+        }
+    </script>
+</body>
+
+</html>
+

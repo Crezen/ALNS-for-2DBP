@@ -1,0 +1,7 @@
+bins:6
+bin:0 nbitems:6 items:0 11 3 1 9 15 
+bin:1 nbitems:2 items:7 5 
+bin:2 nbitems:2 items:12 13 
+bin:3 nbitems:3 items:16 18 10 
+bin:4 nbitems:4 items:17 14 2 4 
+bin:5 nbitems:3 items:19 6 8 

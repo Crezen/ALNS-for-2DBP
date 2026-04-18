@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Packing Solution</title>
+</head>
+
+<body>
+    <canvas id="myCanvas" width="1280" height="8000" style="width: 1280px; height: 8000px;"></canvas>
+    <script type="text/javascript">
+        var canvas = document.getElementById("myCanvas");
+        var context = canvas.getContext("2d");
+
+
+	 var json={'instance_id': 'class4_20_3', 'packs': [{'bin': {'width': 100, 'height': 100, 'area': 10000}, 'skyline': {'segments': [[0, 27, 26], [28, 40, 29], [41, 46, 30], [47, 76, 20], [77, 99, 27]]}, 'placements': [{'w': 35, 'h': 20, 'x1': 0, 'y1': 0}, {'w': 29, 'h': 15, 'x1': 71, 'y1': 0}, {'w': 25, 'h': 16, 'x1': 35, 'y1': 0}, {'w': 11, 'h': 32, 'x1': 60, 'y1': 0}, {'w': 22, 'h': 17, 'x1': 71, 'y1': 15}, {'w': 20, 'h': 4, 'x1': 35, 'y1': 16}, {'w': 31, 'h': 33, 'x1': 0, 'y1': 20}, {'w': 10, 'h': 33, 'x1': 31, 'y1': 20}, {'w': 1, 'h': 23, 'x1': 41, 'y1': 20}, {'w': 2, 'h': 11, 'x1': 42, 'y1': 20}, {'w': 14, 'h': 11, 'x1': 44, 'y1': 20}, {'w': 10, 'h': 21, 'x1': 42, 'y1': 31}, {'w': 28, 'h': 29, 'x1': 72, 'y1': 32}, {'w': 13, 'h': 28, 'x1': 59, 'y1': 32}, {'w': 17, 'h': 18, 'x1': 42, 'y1': 52}, {'w': 28, 'h': 21, 'x1': 0, 'y1': 53}, {'w': 13, 'h': 18, 'x1': 28, 'y1': 53}, {'w': 35, 'h': 6, 'x1': 65, 'y1': 61}, {'w': 23, 'h': 6, 'x1': 77, 'y1': 67}, {'w': 30, 'h': 10, 'x1': 47, 'y1': 70}], 'used': 7055, 'waste': 439}]}; 
+ function draw_bin(u, x0, y0, pack, ctx) {
+            ctx.beginPath();
+            ctx.lineWidth = "2";
+            ctx.strokeStyle = "black";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                ctx.rect(x, y, u * p.w, u * p.h);
+                ctx.fillStyle = '#' + Math.floor(Math.random() * 11519161).toString(16);
+                // ctx.fillStyle = 'green';
+                ctx.fill();
+            }
+            ctx.rect(x0, y0, u * pack.bin.width, u * pack.bin.height);
+            ctx.stroke();
+            ctx.closePath();
+
+            ctx.fillStyle = 'black';
+            ctx.font = "14px times bold small-caps";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                let text = p.w + "x" + p.h;
+                ctx.fillText(text, x + 2, y + 16);
+            }
+            let text = "bin " + pack.bin.width + "x" + pack.bin.height;
+            ctx.fillText(text, x0 + u * pack.bin.width / 3, y0 + u * pack.bin.height + 30);
+        }
+
+        var u = Math.floor(300 / json.packs[0].bin.width);
+        for (var i = 0; i < json.packs.length; ++i) {
+            var x = i % 4;
+            var y = Math.floor(i / 4);
+            draw_bin(u, 20 + 320 * x, 20 + 360 * y, json.packs[i], context);
+        }
+    </script>
+</body>
+
+</html>
+

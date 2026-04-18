@@ -1,0 +1,18 @@
+bins:17
+bin:0 nbitems:2 items:29 58 
+bin:1 nbitems:2 items:54 6 
+bin:2 nbitems:3 items:51 30 56 
+bin:3 nbitems:3 items:24 1 11 
+bin:4 nbitems:3 items:28 55 57 
+bin:5 nbitems:3 items:36 18 39 
+bin:6 nbitems:3 items:4 21 0 
+bin:7 nbitems:3 items:37 38 13 
+bin:8 nbitems:4 items:12 16 2 14 
+bin:9 nbitems:4 items:25 44 47 23 
+bin:10 nbitems:4 items:45 15 5 3 
+bin:11 nbitems:4 items:22 49 32 10 
+bin:12 nbitems:4 items:46 43 33 19 
+bin:13 nbitems:4 items:31 9 52 42 
+bin:14 nbitems:4 items:20 34 53 41 
+bin:15 nbitems:5 items:7 27 35 8 26 
+bin:16 nbitems:5 items:17 59 40 50 48 

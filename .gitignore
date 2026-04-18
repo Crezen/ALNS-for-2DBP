@@ -1,0 +1,31 @@
+# C++
+cmake-build-*/
+build/
+*.ilk
+*.obj
+*.pdb
+*.exe
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Rust
+/target/
+**/*.rs.bk
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/

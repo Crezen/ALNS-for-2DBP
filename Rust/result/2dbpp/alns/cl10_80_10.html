@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Packing Solution</title>
+</head>
+
+<body>
+    <canvas id="myCanvas" width="1280" height="8000" style="width: 1280px; height: 8000px;"></canvas>
+    <script type="text/javascript">
+        var canvas = document.getElementById("myCanvas");
+        var context = canvas.getContext("2d");
+
+
+	 var json={"instance_id":"cl10_80_10","packs":[{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":0,"w":100,"h":53,"x1":0,"y1":0},{"bin_id":0,"w":46,"h":47,"x1":0,"y1":53},{"bin_id":0,"w":45,"h":47,"x1":46,"y1":53},{"bin_id":0,"w":6,"h":42,"x1":91,"y1":53},{"bin_id":0,"w":3,"h":28,"x1":97,"y1":53}],"used":9913,"waste":87},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":1,"w":98,"h":63,"x1":0,"y1":0},{"bin_id":1,"w":2,"h":38,"x1":98,"y1":0},{"bin_id":1,"w":2,"h":32,"x1":98,"y1":38},{"bin_id":1,"w":97,"h":36,"x1":0,"y1":63},{"bin_id":1,"w":1,"h":26,"x1":97,"y1":63}],"used":9832,"waste":168},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":2,"w":72,"h":92,"x1":0,"y1":0},{"bin_id":2,"w":28,"h":91,"x1":72,"y1":0},{"bin_id":2,"w":17,"h":1,"x1":72,"y1":91},{"bin_id":2,"w":17,"h":8,"x1":0,"y1":92},{"bin_id":2,"w":43,"h":7,"x1":17,"y1":92},{"bin_id":2,"w":12,"h":6,"x1":60,"y1":92},{"bin_id":2,"w":35,"h":1,"x1":60,"y1":98},{"bin_id":2,"w":34,"h":1,"x1":17,"y1":99}],"used":9767,"waste":233},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":3,"w":79,"h":80,"x1":0,"y1":0},{"bin_id":3,"w":21,"h":32,"x1":79,"y1":0},{"bin_id":3,"w":21,"h":2,"x1":79,"y1":32},{"bin_id":3,"w":17,"h":47,"x1":79,"y1":34},{"bin_id":3,"w":70,"h":17,"x1":0,"y1":80},{"bin_id":3,"w":14,"h":17,"x1":70,"y1":81},{"bin_id":3,"w":15,"h":10,"x1":84,"y1":81}],"used":9411,"waste":589},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":4,"w":63,"h":74,"x1":0,"y1":0},{"bin_id":4,"w":28,"h":79,"x1":63,"y1":0},{"bin_id":4,"w":8,"h":49,"x1":91,"y1":0},{"bin_id":4,"w":30,"h":26,"x1":0,"y1":74},{"bin_id":4,"w":19,"h":21,"x1":30,"y1":74},{"bin_id":4,"w":44,"h":15,"x1":49,"y1":79},{"bin_id":4,"w":41,"h":6,"x1":49,"y1":94}],"used":9351,"waste":649},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":5,"w":94,"h":66,"x1":0,"y1":0},{"bin_id":5,"w":24,"h":34,"x1":0,"y1":66},{"bin_id":5,"w":12,"h":34,"x1":24,"y1":66},{"bin_id":5,"w":48,"h":31,"x1":36,"y1":66},{"bin_id":5,"w":10,"h":31,"x1":84,"y1":66}],"used":9226,"waste":774},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":6,"w":43,"h":100,"x1":0,"y1":0},{"bin_id":6,"w":50,"h":96,"x1":43,"y1":0},{"bin_id":6,"w":7,"h":9,"x1":93,"y1":0},{"bin_id":6,"w":1,"h":44,"x1":93,"y1":9}],"used":9207,"waste":793},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":7,"w":61,"h":57,"x1":0,"y1":0},{"bin_id":7,"w":39,"h":14,"x1":61,"y1":0},{"bin_id":7,"w":32,"h":45,"x1":61,"y1":14},{"bin_id":7,"w":40,"h":32,"x1":0,"y1":57},{"bin_id":7,"w":30,"h":30,"x1":40,"y1":59},{"bin_id":7,"w":28,"h":33,"x1":70,"y1":59},{"bin_id":7,"w":46,"h":11,"x1":0,"y1":89}],"used":9073,"waste":927},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":8,"w":69,"h":93,"x1":0,"y1":0},{"bin_id":8,"w":31,"h":42,"x1":69,"y1":0},{"bin_id":8,"w":24,"h":39,"x1":69,"y1":42},{"bin_id":8,"w":88,"h":3,"x1":0,"y1":93}],"used":8919,"waste":1081},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":9,"w":80,"h":73,"x1":0,"y1":0},{"bin_id":9,"w":20,"h":25,"x1":80,"y1":0},{"bin_id":9,"w":46,"h":27,"x1":0,"y1":73},{"bin_id":9,"w":44,"h":27,"x1":46,"y1":73}],"used":8770,"waste":1230},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":10,"w":64,"h":56,"x1":0,"y1":0},{"bin_id":10,"w":36,"h":38,"x1":64,"y1":0},{"bin_id":10,"w":33,"h":44,"x1":64,"y1":38},{"bin_id":10,"w":39,"h":39,"x1":0,"y1":56},{"bin_id":10,"w":41,"h":14,"x1":39,"y1":82}],"used":8499,"waste":1501},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,84,2],[85,99,16]]},"placements":[{"bin_id":11,"w":88,"h":14,"x1":0,"y1":0},{"bin_id":11,"w":50,"h":24,"x1":0,"y1":14},{"bin_id":11,"w":43,"h":27,"x1":50,"y1":14},{"bin_id":11,"w":47,"h":23,"x1":0,"y1":38},{"bin_id":11,"w":43,"h":23,"x1":47,"y1":41},{"bin_id":11,"w":46,"h":9,"x1":0,"y1":61},{"bin_id":11,"w":85,"h":14,"x1":0,"y1":70},{"bin_id":11,"w":85,"h":14,"x1":0,"y1":84}],"used":8457,"waste":1133},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":12,"w":42,"h":98,"x1":0,"y1":0},{"bin_id":12,"w":49,"h":46,"x1":42,"y1":0},{"bin_id":12,"w":41,"h":46,"x1":42,"y1":46}],"used":8256,"waste":1744},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":13,"w":80,"h":42,"x1":0,"y1":0},{"bin_id":13,"w":93,"h":22,"x1":0,"y1":42},{"bin_id":13,"w":66,"h":28,"x1":0,"y1":64},{"bin_id":13,"w":34,"h":24,"x1":66,"y1":64}],"used":8070,"waste":1930},{"bin":{"width":100,"height":100,"area":10000},"skyline":{"segments":[[0,99,0]]},"placements":[{"bin_id":14,"w":65,"h":66,"x1":0,"y1":0},{"bin_id":14,"w":35,"h":15,"x1":65,"y1":0},{"bin_id":14,"w":8,"h":85,"x1":65,"y1":15},{"bin_id":14,"w":43,"h":33,"x1":0,"y1":66}],"used":6914,"waste":3086}]}; 
+ function draw_bin(u, x0, y0, pack, ctx) {
+            ctx.beginPath();
+            ctx.lineWidth = "2";
+            ctx.strokeStyle = "black";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                ctx.rect(x, y, u * p.w, u * p.h);
+                ctx.fillStyle = '#' + Math.floor(Math.random() * 11519161).toString(16);
+                // ctx.fillStyle = 'green';
+                ctx.fill();
+            }
+            ctx.rect(x0, y0, u * pack.bin.width, u * pack.bin.height);
+            ctx.stroke();
+            ctx.closePath();
+
+            ctx.fillStyle = 'black';
+            ctx.font = "14px times bold small-caps";
+            for (var i = 0; i < pack.placements.length; ++i) {
+                let p = pack.placements[i];
+                let x = x0 + u * p.x1;
+                let y = y0 + u * (pack.bin.height - p.h - p.y1);
+                let text = p.w + "x" + p.h;
+                ctx.fillText(text, x + 2, y + 16);
+            }
+            let text = "bin " + pack.bin.width + "x" + pack.bin.height;
+            ctx.fillText(text, x0 + u * pack.bin.width / 3, y0 + u * pack.bin.height + 30);
+        }
+
+        var u = Math.floor(300 / json.packs[0].bin.width);
+        for (var i = 0; i < json.packs.length; ++i) {
+            var x = i % 4;
+            var y = Math.floor(i / 4);
+            draw_bin(u, 20 + 320 * x, 20 + 360 * y, json.packs[i], context);
+        }
+    </script>
+</body>
+
+</html>
+
